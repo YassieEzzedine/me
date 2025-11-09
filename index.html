@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yassine Ezzedine - CV</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: #e2e8f0;
+            line-height: 1.6;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: rgba(15, 23, 42, 0.95);
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            overflow: hidden;
+            border: 1px solid rgba(94, 234, 212, 0.1);
+        }
+
+        .header {
+            background: linear-gradient(135deg, #0ea5e9 0%, #0d9488 100%);
+            padding: 40px 50px;
+            text-align: center;
+            position: relative;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23000000' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+            opacity: 0.2;
+        }
+
+        .name {
+            font-size: 2.8em;
+            font-weight: 700;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            position: relative;
+            z-index: 1;
+        }
+
+        .role {
+            font-size: 1.3em;
+            opacity: 0.9;
+            font-weight: 300;
+            position: relative;
+            z-index: 1;
+        }
+
+        .contact-bar {
+            background: rgba(15, 23, 42, 0.8);
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 15px;
+            border-bottom: 2px solid #0ea5e9;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.9em;
+            color: #94a3b8;
+        }
+
+        .contact-item a {
+            color: #0ea5e9;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .contact-item a:hover {
+            color: #5eead4;
+        }
+
+        .content {
+            padding: 50px;
+        }
+
+        .section {
+            margin-bottom: 35px;
+        }
+
+        .section-title {
+            font-size: 1.5em;
+            font-weight: 600;
+            color: #5eead4;
+            margin-bottom: 15px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #0ea5e9;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section-title::before {
+            content: '➤';
+            color: #0ea5e9;
+        }
+
+        .education-card {
+            background: rgba(30, 41, 59, 0.5);
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #0ea5e9;
+        }
+
+        .edu-header {
+            font-size: 1.2em;
+            font-weight: 600;
+            color: #e2e8f0;
+        }
+
+        .edu-details {
+            color: #94a3b8;
+            margin: 5px 0;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .skill-category {
+            background: rgba(30, 41, 59, 0.5);
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid rgba(94, 234, 212, 0.1);
+        }
+
+        .skill-title {
+            font-weight: 600;
+            color: #5eead4;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+        .skill-list {
+            color: #cbd5e1;
+            line-height: 1.8;
+        }
+
+        .project-card {
+            background: rgba(30, 41, 59, 0.5);
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            border: 1px solid rgba(94, 234, 212, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(14, 165, 233, 0.2);
+        }
+
+        .project-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: start;
+            margin-bottom: 10px;
+        }
+
+        .project-title {
+            font-size: 1.2em;
+            font-weight: 600;
+            color: #e2e8f0;
+        }
+
+        .project-date {
+            color: #94a3b8;
+            font-size: 0.9em;
+        }
+
+        .project-tech {
+            color: #0ea5e9;
+            font-size: 0.9em;
+            margin: 8px 0;
+            font-family: 'Courier New', monospace;
+        }
+
+        .project-desc {
+            color: #cbd5e1;
+        }
+
+        .cert-item {
+            background: rgba(30, 41, 59, 0.5);
+            padding: 15px;
+            margin-bottom: 10px;
+            border-radius: 8px;
+            border-left: 3px solid #0ea5e9;
+        }
+
+        .lang-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        .lang-item {
+            background: rgba(30, 41, 59, 0.5);
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            border: 1px solid rgba(94, 234, 212, 0.1);
+        }
+
+        .lang-name {
+            font-weight: 600;
+            color: #e2e8f0;
+        }
+
+        .lang-level {
+            color: #94a3b8;
+            font-size: 0.9em;
+        }
+
+        .interests {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .interest-tag {
+            background: linear-gradient(135deg, #0ea5e9, #0d9488);
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            color: white;
+        }
+
+        @media print {
+            body {
+                background: white;
+                color: black;
+            }
+            .container {
+                box-shadow: none;
+                border: none;
+            }
+            .header {
+                background: #1e293b !important;
+                -webkit-print-color-adjust: exact;
+            }
+            .name, .role {
+                color: white !important;
+            }
+            .contact-bar {
+                background: #f1f5f9 !important;
+                border-bottom: 2px solid #0ea5e9;
+            }
+            .section-title {
+                color: #0d9488 !important;
+                border-bottom: 2px solid #0ea5e9;
+            }
+            .section-title::before {
+                display: none;
+            }
+            .project-card, .skill-category, .education-card, .cert-item, .lang-item {
+                background: #f8fafc !important;
+                border: 1px solid #e2e8f0 !important;
+            }
+            .interest-tag {
+                background: #0ea5e9 !important;
+                color: white !important;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header {
+                padding: 30px 20px;
+            }
+            .name {
+                font-size: 2.2em;
+            }
+            .contact-bar {
+                padding: 15px 20px;
+            }
+            .content {
+                padding: 30px 20px;
+            }
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1 class="name">YASSINE EZZEDINE</h1>
+            <div class="role">Cybersecurity Master's Candidate</div>
+        </div>
+
+        <div class="contact-bar">
+            <div class="contact-item">📍 Nabeul, Tunisia</div>
+            <div class="contact-item">✉️ <a href="mailto:yassineezzediney2g@gmail.com">yassineezzediney2g@gmail.com</a></div>
+            <div class="contact-item">💼 <a href="https://linkedin.com/in/yassin-ezzedine" target="_blank">LinkedIn</a></div>
+            <div class="contact-item">🐙 <a href="https://github.com/YassieEzzedine" target="_blank">GitHub</a></div>
+        </div>
+
+        <div class="content">
+            <div class="section">
+                <h2 class="section-title">EDUCATION</h2>
+                <div class="education-card">
+                    <div class="edu-header">Faculté de Sciences Économiques de Nabeul</div>
+                    <div class="edu-details">Bachelor in Business Computing (Business Intelligence Specialization)</div>
+                    <div class="edu-details">Expected Graduation: June 2027 | Good Standing</div>
+                    <div class="edu-details" style="margin-top: 10px;">
+                        Relevant Coursework: Network Administration, Database Systems, Information Security Fundamentals, Data Analysis
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">TECHNICAL SKILLS</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <div class="skill-title">🔒 Security & Penetration Testing</div>
+                        <div class="skill-list">
+                            Nmap, Zenmap, Metasploit, Burp Suite, Hydra, SpyEye, Wireshark
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <div class="skill-title">💻 Operating Systems</div>
+                        <div class="skill-list">
+                            Windows, Linux (Kali Linux, Ubuntu, BlackArch)
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <div class="skill-title">🌐 Programming & Web</div>
+                        <div class="skill-list">
+                            JavaScript, React, PHP, HTML, CSS, MySQL, MongoDB
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <div class="skill-title">🛠️ Virtualization & Tools</div>
+                        <div class="skill-list">
+                            VMware, VirtualBox, Git/GitHub, SQL databases
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <div class="skill-title">🌐 Networking</div>
+                        <div class="skill-list">
+                            TCP/IP fundamentals, Cisco certification in progress
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">PROJECTS & EXPERIENCE</h2>
+                
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-title">🏠 Cybersecurity Home Lab</div>
+                        <div class="project-date">Personal Project | 2024-2025</div>
+                    </div>
+                    <div class="project-tech">VMware | VirtualBox | Kali Linux | Metasploit | Nmap | Burp Suite</div>
+                    <div class="project-desc">
+                        • Configured virtualized network environment with multiple VMs for security testing<br>
+                        • Performed vulnerability assessments and penetration testing on isolated systems<br>
+                        • Mastered reconnaissance, exploitation, and web application security analysis
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-title">🎬 Movie Recommender System</div>
+                        <div class="project-date">Course Project | 2024</div>
+                    </div>
+                    <div class="project-tech">JavaScript | React | MySQL/MongoDB</div>
+                    <div class="project-desc">
+                        • Developed recommendation engine using collaborative filtering algorithms<br>
+                        • Integrated database systems for user preference analysis and content suggestions
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-title">👟 E-commerce Website for Shoe Business</div>
+                        <div class="project-date">WordPress Developer | 2024</div>
+                    </div>
+                    <div class="project-tech">WordPress | PHP | MySQL | SSL Security</div>
+                    <div class="project-desc">
+                        • Designed and deployed complete WordPress site with payment integration<br>
+                        • Customized themes, managed product catalog, and configured security plugins & SSL
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-title">🧑‍💻 Personal Portfolio Website</div>
+                        <div class="project-date">Web Developer | 2024</div>
+                    </div>
+                    <div class="project-tech">React | PHP | HTML | CSS | JavaScript | MySQL</div>
+                    <div class="project-desc">
+                        • Built responsive portfolio website to showcase professional experience<br>
+                        • Implemented PHP backend with database integration for contact forms
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">CERTIFICATIONS & TRAINING</h2>
+                <div class="cert-item">
+                    <strong>Coursera: Introduction to Cybersecurity</strong> (72-hour specialization) | 2024
+                </div>
+                <div class="cert-item">
+                    <strong>Cisco Certification:</strong> In Progress | Expected 2025
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">LANGUAGES</h2>
+                <div class="lang-grid">
+                    <div class="lang-item">
+                        <div class="lang-name">Arabic</div>
+                        <div class="lang-level">Native</div>
+                    </div>
+                    <div class="lang-item">
+                        <div class="lang-name">French</div>
+                        <div class="lang-level">Native</div>
+                    </div>
+                    <div class="lang-item">
+                        <div class="lang-name">English</div>
+                        <div class="lang-level">C2 (Proficient)</div>
+                    </div>
+                    <div class="lang-item">
+                        <div class="lang-name">German</div>
+                        <div class="lang-level">A2 (Basic)</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">INTERESTS</h2>
+                <div class="interests">
+                    <div class="interest-tag">Cybersecurity Communities</div>
+                    <div class="interest-tag">Capture The Flag (CTF)</div>
+                    <div class="interest-tag">Ethical Hacking</div>
+                    <div class="interest-tag">Open-Source Intelligence (OSINT)</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.project-card, .skill-category, .education-card').forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(20px)';
+            card.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+            observer.observe(card);
+        });
+    </script>
+</body>
+</html>
